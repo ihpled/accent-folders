@@ -10,5 +10,8 @@
     "51"
   ],
   "settings-schema": "org.gnome.shell.extensions.accent-folders",
-  "gettext-domain": "accent-folders"
+  "gettext-domain": "accent-folders",
+  "donations": {
+    "paypal": "MCastaldo"
+  }
 }
