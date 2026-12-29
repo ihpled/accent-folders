@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <!-- Soft drop shadow for layered depth -->
+    <filter id="layerShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="1.8" stdDeviation="1.8" flood-color="#1a1a2e" flood-opacity="0.18"/>
+    </filter>
+    <filter id="pillShadow" x="-15%" y="-25%" width="130%" height="160%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1c4d8a" flood-opacity="0.20"/>
+    </filter>
+
+    <!-- Back stacked accent folder gradients (official GNOME Adw.AccentColor OKLCH hues) -->
+    <linearGradient id="purpleGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b873cf"/>
+      <stop offset="100%" stop-color="#9141ac"/>
+    </linearGradient>
+
+    <linearGradient id="orangeGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f37b3d"/>
+      <stop offset="100%" stop-color="#ed5b00"/>
+    </linearGradient>
+
+    <linearGradient id="tealGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#45aec0"/>
+      <stop offset="100%" stop-color="#2190a4"/>
+    </linearGradient>
+
+    <!-- Main front Adwaita-inspired Blue folder gradients -->
+    <linearGradient id="blueBackGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4b94eb"/>
+      <stop offset="100%" stop-color="#3584e4"/>
+    </linearGradient>
+
+    <linearGradient id="blueEdgeGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4a90e2"/>
+      <stop offset="6%" stop-color="#99c5fa"/>
+      <stop offset="14%" stop-color="#5b9be8"/>
+      <stop offset="86%" stop-color="#5b9be8"/>
+      <stop offset="94%" stop-color="#a8ccf5"/>
+      <stop offset="100%" stop-color="#4a90e2"/>
+    </linearGradient>
+
+    <linearGradient id="blueFlapGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b2d3fa"/>
+      <stop offset="100%" stop-color="#8ebcf0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Stacked Accent Layer 1 (Back-most: Purple) -->
+  <g filter="url(#layerShadow)">
+    <rect x="24" y="10" width="80" height="44" rx="10" fill="url(#purpleGrad)"/>
+    <path d="M34 10.75 H94 A9.25 9.25 0 0 1 103.25 20 V21 A9.25 9.25 0 0 0 94 11.75 H34 A9.25 9.25 0 0 0 24.75 21 V20 A9.25 9.25 0 0 1 34 10.75 Z" fill="#ffffff" opacity="0.28"/>
+  </g>
+
+  <!-- Stacked Accent Layer 2 (Middle: Orange) -->
+  <g filter="url(#layerShadow)">
+    <rect x="18" y="19" width="92" height="44" rx="10" fill="url(#orangeGrad)"/>
+    <path d="M28 19.75 H100 A9.25 9.25 0 0 1 109.25 29 V30 A9.25 9.25 0 0 0 100 20.75 H28 A9.25 9.25 0 0 0 18.75 30 V29 A9.25 9.25 0 0 1 28 19.75 Z" fill="#ffffff" opacity="0.28"/>
+  </g>
+
+  <!-- Stacked Accent Layer 3 (Near-front: Teal) -->
+  <g filter="url(#layerShadow)">
+    <rect x="12" y="28" width="104" height="48" rx="10" fill="url(#tealGrad)"/>
+    <path d="M22 28.75 H106 A9.25 9.25 0 0 1 115.25 38 V39 A9.25 9.25 0 0 0 106 29.75 H22 A9.25 9.25 0 0 0 12.75 39 V38 A9.25 9.25 0 0 1 22 28.75 Z" fill="#ffffff" opacity="0.28"/>
+  </g>
+
+  <!-- Main Front Folder: Back plate with left tab & subtle upper rim -->
+  <g filter="url(#layerShadow)">
+    <path fill="url(#blueBackGrad)"
+          d="M22 37
+             H46.5
+             C49.8 37 52.8 38.8 54.4 41.6
+             L56.1 44.4
+             C57.3 46.4 59.5 47.6 61.9 47.6
+             H106
+             C111.52 47.6 116 52.08 116 57.6
+             V107
+             C116 112.52 111.52 117 106 117
+             H22
+             C16.48 117 12 112.52 12 107
+             V47
+             C12 41.48 16.48 37 22 37 Z"/>
+    <!-- Subtle top highlight on the blue back tab -->
+    <path d="M22 37.75 H46.5 C49.5 37.75 52.2 39.4 53.7 42 L55.4 44.8 C56.7 47 59.1 48.35 61.9 48.35 H106 A9.25 9.25 0 0 1 115.25 57.6 V58.6 A9.25 9.25 0 0 0 106 49.35 H61.9 C59.1 49.35 56.7 48 55.4 45.8 L53.7 43 C52.2 40.4 49.5 38.75 46.5 38.75 H22 A9.25 9.25 0 0 0 12.75 48 V47 A9.25 9.25 0 0 1 22 37.75 Z" fill="#ffffff" opacity="0.22"/>
+  </g>
+
+  <!-- Main Front Folder: 3D bottom lip extrusion -->
+  <path fill="url(#blueEdgeGrad)"
+        d="M22 55
+           H106
+           C111.52 55 116 59.48 116 65
+           V107
+           C116 112.52 111.52 117 106 117
+           H22
+           C16.48 117 12 112.52 12 107
+           V65
+           C12 59.48 16.48 55 22 55 Z"/>
+
+  <!-- Main Front Folder: Front flap -->
+  <path fill="url(#blueFlapGrad)"
+        d="M22 51
+           H106
+           C111.52 51 116 55.48 116 61
+           V103
+           C116 108.52 111.52 113 106 113
+           H22
+           C16.48 113 12 108.52 12 103
+           V61
+           C12 55.48 16.48 51 22 51 Z"/>
+
+  <!-- Subtle top highlight along front flap -->
+  <path d="M22 51.75 H106 A9.25 9.25 0 0 1 115.25 61 V62 A9.25 9.25 0 0 0 106 52.75 H22 A9.25 9.25 0 0 0 12.75 62 V61 A9.25 9.25 0 0 1 22 51.75 Z" fill="#ffffff" opacity="0.45"/>
+
+  <!-- GNOME Accent Swatch Pill on Front Flap -->
+  <g filter="url(#pillShadow)">
+    <rect x="26" y="70" width="76" height="24" rx="12" fill="#ffffff" opacity="0.94"/>
+  </g>
+
+  <!-- 4 official GNOME accent color dots inside the pill -->
+  <!-- Blue (active selection ring) -->
+  <circle cx="41" cy="82" r="7.4" fill="none" stroke="#3584e4" stroke-width="1.8" opacity="0.35"/>
+  <circle cx="41" cy="82" r="5.4" fill="#3584e4"/>
+
+  <!-- Teal -->
+  <circle cx="56.5" cy="82" r="5.4" fill="#2190a4"/>
+
+  <!-- Orange -->
+  <circle cx="72" cy="82" r="5.4" fill="#ed5b00"/>
+
+  <!-- Purple -->
+  <circle cx="87.5" cy="82" r="5.4" fill="#9141ac"/>
+</svg>
