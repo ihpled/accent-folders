@@ -2,6 +2,8 @@
 
 Lightweight GNOME Shell extension (48–51) that keeps Nautilus, GTK4 file pickers, and system folder icons synchronized with the active GNOME `accent-color`.
 
+![Accent Folders screenshot](assets/screenshot.png)
+
 ## How It Works
 
 1. **Perceptual OKLCH Recoloring**
