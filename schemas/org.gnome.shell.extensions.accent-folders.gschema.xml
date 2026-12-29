@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="accent-folders">
+  <schema id="org.gnome.shell.extensions.accent-folders" path="/org/gnome/shell/extensions/accent-folders/">
+
+    <key name="enabled" type="b">
+      <default>true</default>
+      <summary>Synchronize folder icons with accent color</summary>
+      <description>When enabled, Accent Folders switches the system icon theme to a lightweight Adwaita child theme matching the active GNOME accent color.</description>
+    </key>
+
+    <key name="base-icon-theme" type="s">
+      <default>''</default>
+      <summary>Original base icon theme</summary>
+      <description>The user's original org.gnome.desktop.interface icon-theme saved before Accent Folders took over. Inherited by generated micro-themes and restored when paused or disabled.</description>
+    </key>
+
+    <key name="use-base-for-blue" type="b">
+      <default>true</default>
+      <summary>Use base icon theme for blue accent</summary>
+      <description>When the GNOME accent color is blue, apply the original base icon theme directly instead of Adwaita-Accent-blue.</description>
+    </key>
+
+    <key name="sync-crest-icons" type="b">
+      <default>true</default>
+      <summary>Synchronize Crest custom folder icons</summary>
+      <description>Automatically tint default-blue Adwaita folder SVGs in ~/.local/share/crest/icons/ to match the active GNOME accent color while preserving custom-colored icons and backing up originals.</description>
+    </key>
+
+    <key name="themes-signature" type="s">
+      <default>''</default>
+      <summary>Generated icon themes signature</summary>
+      <description>Fingerprint of the generator version, base icon theme, and source Adwaita SVGs used to avoid unnecessary regeneration on startup.</description>
+    </key>
+
+    <key name="regenerate-nonce" type="x">
+      <default>0</default>
+      <summary>Regeneration signal counter</summary>
+      <description>Incremented by Preferences after regenerating icon themes so the active GNOME Shell extension reloads the current icon theme live.</description>
+    </key>
+
+  </schema>
+</schemalist>

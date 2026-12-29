@@ -1,0 +1,149 @@
+# Italian translations for Accent Folders GNOME Shell Extension.
+# Copyright (C) 2026 Mauro Castaldo
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: accent-folders 1\n"
+"POT-Creation-Date: 2026-12-24 15:20+0100\n"
+"PO-Revision-Date: 2026-12-24 15:20+0100\n"
+"Last-Translator: Mauro Castaldo\n"
+"Language-Team: Italian\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Blue"
+msgstr "Blu"
+
+msgid "Teal"
+msgstr "Verde acqua"
+
+msgid "Green"
+msgstr "Verde"
+
+msgid "Yellow"
+msgstr "Giallo"
+
+msgid "Orange"
+msgstr "Arancione"
+
+msgid "Red"
+msgstr "Rosso"
+
+msgid "Pink"
+msgstr "Rosa"
+
+msgid "Purple"
+msgstr "Viola"
+
+msgid "Slate"
+msgstr "Ardesia"
+
+msgid "Accent Folders"
+msgstr "Accent Folders"
+
+msgid "Current Status"
+msgstr "Stato attuale"
+
+msgid "Folder icons automatically follow the GNOME accent color from Settings → Appearance."
+msgstr "Le icone delle cartelle seguono automaticamente il colore d'accento di GNOME da Impostazioni → Aspetto."
+
+msgid "Active Accent Color"
+msgstr "Colore d'accento attivo"
+
+msgid "Click any folder to switch GNOME accent color and preview it live"
+msgstr "Clicca su una cartella per cambiare il colore d'accento di GNOME e vederlo in anteprima"
+
+msgid "Behavior"
+msgstr "Comportamento"
+
+msgid "Sync Folder Icons"
+msgstr "Sincronizza icone cartelle"
+
+msgid "Automatically switch the icon theme when the GNOME accent color changes"
+msgstr "Cambia automaticamente il tema icone quando varia il colore d'accento di GNOME"
+
+msgid "Use Original Theme for Blue"
+msgstr "Usa il tema originale per il blu"
+
+msgid "Keep the saved base icon theme when accent color is blue instead of Adwaita-Accent-blue"
+msgstr "Mantiene il tema icone di base salvato quando il colore d'accento è blu invece di Adwaita-Accent-blue"
+
+msgid "Sync Crest Custom Folder Icons"
+msgstr "Sincronizza icone personalizzate Crest"
+
+msgid "Tint default-blue SVGs in ~/.local/share/crest/icons/ (no Crest icons found)"
+msgstr "Colora gli SVG blu predefiniti in ~/.local/share/crest/icons/ (nessuna icona Crest trovata)"
+
+msgid "%d default-blue Crest icons synced (%d custom-colored untouched)"
+msgstr "%d icone Crest blu sincronizzate (%d con colore personalizzato intatte)"
+
+msgid "%d default-blue Crest icons synced"
+msgstr "%d icone Crest blu sincronizzate"
+
+msgid "Base Icon Theme"
+msgstr "Tema icone di base"
+
+msgid "Restore Original"
+msgstr "Ripristina originale"
+
+msgid "Pause synchronization and restore the original icon theme"
+msgstr "Metti in pausa la sincronizzazione e ripristina il tema icone originale"
+
+msgid "Generated Icon Themes"
+msgstr "Temi icone generati"
+
+msgid "Micro-themes are generated from %s into ~/.local/share/icons/ preserving local icon overrides."
+msgstr "I micro-temi sono generati da %s in ~/.local/share/icons/ preservando eventuali override locali."
+
+msgid "Adwaita-Accent Micro-Themes"
+msgstr "Micro-temi Adwaita-Accent"
+
+msgid "Regenerate Icons"
+msgstr "Rigenera icone"
+
+msgid "Rebuild all 9 Adwaita-Accent-* micro-themes from system Adwaita SVGs"
+msgstr "Rigenera tutti i 9 micro-temi Adwaita-Accent-* dagli SVG Adwaita di sistema"
+
+msgid "Remove Generated Themes"
+msgstr "Rimuovi temi generati"
+
+msgid "Pause syncing, restore the base icon theme, and delete Adwaita-Accent-* folders from ~/.local/share/icons/"
+msgstr "Mette in pausa la sincronizzazione, ripristina il tema icone di base ed elimina le cartelle Adwaita-Accent-* da ~/.local/share/icons/"
+
+msgid "Remove"
+msgstr "Rimuovi"
+
+msgid "Active"
+msgstr "Attivo"
+
+msgid "Paused"
+msgstr "In pausa"
+
+msgid "Current icon theme: %s"
+msgstr "Tema icone attivo: %s"
+
+msgid "Saved theme: %s (Inherits: %s)"
+msgstr "Tema salvato: %s (Eredita: %s)"
+
+msgid "%d of %d micro-themes installed in ~/.local/share/icons/"
+msgstr "%d di %d micro-temi installati in ~/.local/share/icons/"
+
+msgid "Restored icon theme “%s”"
+msgstr "Ripristinato il tema icone “%s”"
+
+msgid "Regenerated %d accent themes (%d icons each)"
+msgstr "Rigenerati %d temi d'accento (%d icone ciascuno)"
+
+msgid "Failed to regenerate icons: %s"
+msgstr "Rigenerazione icone non riuscita: %s"
+
+msgid "Removed %d generated theme(s) and restored “%s”"
+msgstr "Rimossi %d temi generati e ripristinato “%s”"
+
+msgid "No generated themes found to remove"
+msgstr "Nessun tema generato da rimuovere"
+
+msgid "Failed to remove generated themes: %s"
+msgstr "Rimozione dei temi generati non riuscita: %s"

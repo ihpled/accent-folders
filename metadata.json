@@ -1,0 +1,14 @@
+{
+  "uuid": "accent-folders@mcast.gnomext.com",
+  "name": "Accent Folders",
+  "description": "Automatically synchronizes Nautilus and system folder icons with the active GNOME accent color by generating lightweight Adwaita-based icon themes tinted in OKLCH.",
+  "url": "https://github.com/ihpled/accent-folders",
+  "shell-version": [
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.accent-folders",
+  "gettext-domain": "accent-folders"
+}
